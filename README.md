@@ -89,7 +89,7 @@ A Java-based terminal application for managing contacts with a focus on clean ap
 
 ## ✍️ Random Dev Quote
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=8FF5ED&center=true&vCenter=true&width=650&lines=I+would+tell+you+a+UDP+joke%2C+but+you+might+not+get+it." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=7EE787&center=true&vCenter=true&width=750&lines=I+would+tell+you+a+UDP+joke%2C+but+you+might+not+get+it." />
 </p>
 
 ## 🌟 Let's Connect!
