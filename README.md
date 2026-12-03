@@ -87,6 +87,9 @@ A Java-based terminal application for managing contacts with a focus on clean ap
 
 ---
 
+## ✍️ Random Dev Quote
+I would tell you a UDP joke, but you might not get it**.
+
 ## 🌟 Let's Connect!
 
 I'm always interested in **building projects, exploring new technologies, and collaborating on interesting software and AI ideas**.
